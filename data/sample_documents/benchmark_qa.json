@@ -1,0 +1,42 @@
+[
+  {
+    "id": "Q1",
+    "question": "What is the guaranteed minimum piece-rate paid to seasonal agariya workers per metric ton of Grade-A crystal salt?",
+    "expected_answer": "INR 485 per metric ton",
+    "required_keywords": ["485"],
+    "gold_source": "01_wages_and_piece_rates.txt",
+    "gold_snippet_hint": "INR 485 per metric ton"
+  },
+  {
+    "id": "Q2",
+    "question": "What is the maximum percentage of a worker's gross fortnightly payout that can be deducted for co-operative credit loans?",
+    "expected_answer": "15 percent",
+    "required_keywords": ["15"],
+    "gold_source": "01_wages_and_piece_rates.txt",
+    "gold_snippet_hint": "never exceed 15 percent"
+  },
+  {
+    "id": "Q3",
+    "question": "How much is the annual textbook and uniform stipend for children of active Federation members?",
+    "expected_answer": "INR 3,200 per student",
+    "required_keywords": ["3,200", "3200"],
+    "gold_source": "02_worker_welfare_and_housing.txt",
+    "gold_snippet_hint": "INR 3,200 per student"
+  },
+  {
+    "id": "Q4",
+    "question": "During which afternoon hours does the mandatory heat-stress rest apply when shade temperature exceeds 42 degrees Celsius?",
+    "expected_answer": "12:30 to 15:30 IST",
+    "required_keywords": ["12:30", "15:30"],
+    "gold_source": "03_occupational_safety_and_ppe.txt",
+    "gold_snippet_hint": "12:30 to 15:30 IST"
+  },
+  {
+    "id": "Q5",
+    "question": "What protective equipment does the Federation issue free of cost to every worker at season launch?",
+    "expected_answer": "Two pairs of PVC knee-high gumboots, polarized UV-400 sunglasses, and barrier skin cream",
+    "required_keywords": ["gumboots", "sunglasses", "cream"],
+    "gold_source": "03_occupational_safety_and_ppe.txt",
+    "gold_snippet_hint": "PVC knee-high gumboots"
+  }
+]

@@ -195,4 +195,4 @@ with right:
         use_container_width=True,
         hide_index=True,
     )
-    st.page_link("pages/9_Live_RAG_Lab.py", label="Run an actual live LLM experiment in Live RAG Lab →")
+    st.info("To test with a real LLM and your own API key, select **9 Live RAG Lab** in the left sidebar.")
