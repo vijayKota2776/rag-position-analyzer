@@ -147,7 +147,7 @@ fig.add_annotation(
 fig.update_xaxes(title_text="Gold Chunk Position (1 = Start of Context, 10 = End of Context)", dtick=1, range=[0.5, 10.5])
 fig.update_yaxes(title_text="Accuracy (%)", range=[48, 102])
 style_plotly_figure(fig, height=450)
-st.plotly_chart(fig, use_container_width=True)
+st.plotly_chart(fig, width="stretch")
 
 st.subheader("Position-Level Accuracy & 95% Confidence Intervals")
 display_df = ci_df[
@@ -172,7 +172,7 @@ st.dataframe(
             "Margin of Error (±pp)": "±{:.1f}",
         }
     ),
-    use_container_width=True,
+    width="stretch",
     hide_index=True,
 )
 

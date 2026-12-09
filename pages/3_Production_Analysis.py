@@ -95,7 +95,7 @@ with left:
                 "Weighted Contribution (%)": "{:.2f}%",
             }
         ),
-        use_container_width=True,
+        width="stretch",
         hide_index=True,
     )
 
@@ -124,7 +124,7 @@ with right:
     )
     fig.update_yaxes(title_text="Accuracy (%)", range=[65, 90])
     style_plotly_figure(fig, height=340)
-    st.plotly_chart(fig, use_container_width=True)
+    st.plotly_chart(fig, width="stretch")
 
 st.markdown(
     f"""

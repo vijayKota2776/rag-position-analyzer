@@ -83,7 +83,7 @@ st.dataframe(
             "Token Reduction (%)": "{:.1f}%",
         }
     ),
-    use_container_width=True,
+    width="stretch",
     hide_index=True,
 )
 
@@ -129,7 +129,7 @@ with col_left:
     fig_pareto.update_xaxes(title_text="Average Prompt Tokens per Query (Lower is Cheaper)", range=[1800, 6800])
     fig_pareto.update_yaxes(title_text="Production Accuracy (%)", range=[76, 89])
     style_plotly_figure(fig_pareto, height=400)
-    st.plotly_chart(fig_pareto, use_container_width=True)
+    st.plotly_chart(fig_pareto, width="stretch")
 
 with col_right:
     st.subheader("Accuracy Gain vs. Token Reduction (%)")
@@ -158,7 +158,7 @@ with col_right:
     fig_bars.update_xaxes(title_text="Variant")
     fig_bars.update_yaxes(title_text="Percentage (%)", range=[0, 72])
     style_plotly_figure(fig_bars, height=400)
-    st.plotly_chart(fig_bars, use_container_width=True)
+    st.plotly_chart(fig_bars, width="stretch")
 
 st.subheader("Strategy Analysis: Advantages & Trade-Offs")
 card_cols = st.columns(2)

@@ -8,6 +8,9 @@ from dataclasses import dataclass
 import os
 import time
 from typing import Dict, Optional
+from dotenv import load_dotenv
+
+load_dotenv(override=False)
 
 
 PROVIDER_DEFAULT_MODELS: Dict[str, str] = {

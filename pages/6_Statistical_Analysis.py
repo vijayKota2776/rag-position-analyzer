@@ -102,7 +102,7 @@ if interval_method == "Wald vs. Wilson Score 95% CI":
 fig.update_xaxes(title_text="Gold Chunk Position", dtick=1, range=[0.5, 10.6])
 fig.update_yaxes(title_text="Accuracy (%) with 95% CI", range=[48, 100])
 style_plotly_figure(fig, height=410)
-st.plotly_chart(fig, use_container_width=True)
+st.plotly_chart(fig, width="stretch")
 
 st.warning(
     "**Methodological Guardrail on Confidence Intervals:** Do **not** claim formal statistical significance "
@@ -181,6 +181,6 @@ else:
                 "below_0_05": "p < 0.05",
             }
         ).style.format({"Exact McNemar p-value": "{:.5f}"}),
-        use_container_width=True,
+        width="stretch",
         hide_index=True,
     )

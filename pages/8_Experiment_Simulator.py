@@ -149,7 +149,7 @@ with st.expander("Inspect Full Prompt Text Order (10 Chunks)", expanded=False):
                 "historical_pos_accuracy_pct": "Historical Slot Accuracy (%)",
             }
         ),
-        use_container_width=True,
+        width="stretch",
         hide_index=True,
     )
 
@@ -171,7 +171,7 @@ with left:
     )
     fig.update_yaxes(title_text="Historical Dataset Accuracy (%)", range=[50, 98])
     style_plotly_figure(fig, height=340)
-    st.plotly_chart(fig, use_container_width=True)
+    st.plotly_chart(fig, width="stretch")
 
 with right:
     st.dataframe(
@@ -192,7 +192,7 @@ with right:
                 "% of Peak Performance": "{:.1f}%",
             }
         ),
-        use_container_width=True,
+        width="stretch",
         hide_index=True,
     )
     st.info("To test with a real LLM and your own API key, select **9 Live RAG Lab** in the left sidebar.")

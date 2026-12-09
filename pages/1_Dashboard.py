@@ -130,7 +130,7 @@ with left_col:
     fig_pos.update_xaxes(title_text="Gold Chunk Position in 10-Chunk Prompt", dtick=1, range=[0.6, 10.4])
     fig_pos.update_yaxes(title_text="Answer Accuracy (%)", range=[55, 96])
     style_plotly_figure(fig_pos, height=390)
-    st.plotly_chart(fig_pos, use_container_width=True)
+    st.plotly_chart(fig_pos, width="stretch")
 
 with right_col:
     st.subheader("Monthly Input Token Expenditure (V0–V3)")
@@ -158,7 +158,7 @@ with right_col:
     fig_cost.update_xaxes(title_text="Mitigation Variant")
     fig_cost.update_yaxes(title_text="Monthly Input Cost (INR)", range=[0, max(cost_df["monthly_cost_inr"]) * 1.25])
     style_plotly_figure(fig_cost, height=390)
-    st.plotly_chart(fig_cost, use_container_width=True)
+    st.plotly_chart(fig_cost, width="stretch")
 
 # Best Mitigation & Lost-in-the-Middle Explanation
 col_exp, col_mit = st.columns(2)

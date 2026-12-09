@@ -43,7 +43,7 @@ with p_col2:
     )
 with p_col3:
     st.markdown("<div style='height:1.65rem;'></div>", unsafe_allow_html=True)
-    reset_tokens = st.button("Reset Prompt Tokens to Case-Study Defaults", use_container_width=True)
+    reset_tokens = st.button("Reset Prompt Tokens to Case-Study Defaults", width="stretch")
 
 if reset_tokens:
     for var, tok in default_tokens.items():
@@ -121,7 +121,7 @@ with left:
         range=[0, max(cost_df["monthly_cost_inr"].max(), 100) * 1.25],
     )
     style_plotly_figure(fig, height=380)
-    st.plotly_chart(fig, use_container_width=True)
+    st.plotly_chart(fig, width="stretch")
 
 with right:
     st.subheader("Annual Savings vs. V0 Baseline")
@@ -145,7 +145,7 @@ with right:
         range=[0, max(cost_df["annual_savings_vs_v0_inr"].max(), 100) * 1.25],
     )
     style_plotly_figure(fig_sav, height=380)
-    st.plotly_chart(fig_sav, use_container_width=True)
+    st.plotly_chart(fig_sav, width="stretch")
 
 st.subheader("Detailed Cost Breakdown")
 tbl = cost_df[
@@ -185,7 +185,7 @@ st.dataframe(
             "Input Cost / 1k Correct Answers (₹)": "₹{:,.2f}",
         }
     ),
-    use_container_width=True,
+    width="stretch",
     hide_index=True,
 )
 

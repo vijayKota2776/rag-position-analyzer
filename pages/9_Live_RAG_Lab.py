@@ -102,7 +102,7 @@ with st.expander(f"Preview Retrieved Chunks & Prompt (Gold placed at Slot {previ
         }
         for i, item in enumerate(arranged_preview)
     ]
-    st.dataframe(pd.DataFrame(preview_rows), use_container_width=True, hide_index=True)
+    st.dataframe(pd.DataFrame(preview_rows), width="stretch", hide_index=True)
 
 run_col1, run_col2 = st.columns((1.0, 2.0))
 with run_col1:
@@ -110,7 +110,7 @@ with run_col1:
         "Run Live LLM Evaluation",
         type="primary",
         disabled=(not resolved or not positions_to_test),
-        use_container_width=True,
+        width="stretch",
     )
 with run_col2:
     if not resolved:
@@ -199,9 +199,9 @@ if st.session_state["live_rag_logs"]:
     fig_live.update_xaxes(title_text="Gold Chunk Position (Live Trials)", dtick=1)
     fig_live.update_yaxes(title_text="Pass Rate (%)", range=[0, 115])
     style_plotly_figure(fig_live, height=320)
-    st.plotly_chart(fig_live, use_container_width=True)
+    st.plotly_chart(fig_live, width="stretch")
 
-    st.dataframe(logs_df, use_container_width=True, hide_index=True)
+    st.dataframe(logs_df, width="stretch", hide_index=True)
 
     dl_col, clr_col = st.columns((1.0, 1.0))
     with dl_col:
