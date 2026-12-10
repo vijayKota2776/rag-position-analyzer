@@ -1,8 +1,8 @@
 # RAG Position Analyzer
 
 - **GitHub Repository:** https://github.com/vijayKota2776/rag-position-analyzer
-- **In-Depth Documentation:** [docs/PROJECT_DOCUMENTATION.md](docs/PROJECT_DOCUMENTATION.md)
-- **Live Deployed App:** *Not yet published — deploy via [Streamlit Community Cloud](https://share.streamlit.io/) (`vijayKota2776/rag-position-analyzer`, branch `main`, file `app.py`) or see [Deployment Guide](docs/PROJECT_DOCUMENTATION.md#9-cloud-deployment--live-links).*
+- **In-Depth Documentation:** [Compiled PDF Report](docs/PROJECT_DOCUMENTATION.pdf)
+- **Live Deployed App:** *Deployed on Streamlit Community Cloud by repository owner (share your exact `https://<app>.streamlit.app` URL to link it directly here).*
 
 An interactive research and analytical application investigating the **Lost-in-the-Middle Effect** in Retrieval-Augmented Generation (RAG) prompts, based on the case study:
 
